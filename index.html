@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form-Information</title>
+    <link rel="stylesheet" href="dist/style.css">
+</head>
+<body class="px-2">
+    <fieldset class="bg-gradient-to-r from-amber-400 to-amber-200  text-blue-950 text-center border-2 border-blue-900 w-[20vh] lg:w-full rounded-2xl lg:h-[95vh]">
+        <legend class="text-blue-900">User-Form</legend>
+        <form action=""  id="user" name="user" class=" grid grid-rows-2 lg:p-1  lg:grid lg:grid-cols-2  ">
+           <section class="flex flex-col gap-3 lg:border-r lg:pr-3">
+            <div class="flex flex-col items-start">
+                <label for="" class="text-[14px]">لطفا نام و نام خانوادگی خود را وارد کنی</label>
+                <input id="userName" name="userName" type="text" placeholder="Full name: alireza" class="rounded-[5px] border border-black w-full px-3 text-[12px]">
+            </div>
+            <div class="flex flex-col items-start">
+                <label for="" class="text-[14px]">شماره موبایل خود را وارد کنید:</label>
+                <input id="userPhone" name="userPhone" type="tel" placeholder="+98935*******" class="rounded-[5px] border border-black w-full px-3 text-[12px]">
+            </div>
+            <div class="flex flex-col items-start">
+                <label for="" class="text-[14px]">لطفا ایمیل خود را وارد کنید:</label>
+                <input id="email" name="email" type="email" placeholder="kamare@gmail.com" class="rounded-[5px] border border-black w-full px-3  text-[12px]">
+            </div>
+            <div class="flex flex-col items-start">
+                <label for="" class="text-[14px]">ادرس   خود را وارد کنید</label>
+                <input type="text" id="address" name="address" placeholder="Vaein" class="rounded-[5px] border border-black w-full px-3 text-[12px]">
+            </div>
+            <div class="flex flex-col items-start">
+                <label for="" class="text-[14px]">لطفا لینک پروفایل حرفه‌ای خود را وارد کنید:</label>
+                <input type="url" id="profile" name="profile" placeholder="https://github.com/Itmabna" class="rounded-[5px] border border-black w-full px-3 text-[12px]">
+            </div>
+            <div class="flex flex-col items-start">
+                <label for="" class="text-[14px]">لطفا آخرین مدرک تحصیلی خود را وارد کنید:</label>
+                <span class="flex items-center justify-between w-full">
+                    <div class="flex items-center gap-0.5">
+                        <label for="" class="text-[12px]">دیپلم</label>
+                        <input id="evidence" name="evidence" type="checkbox" value="Diploma">
+                    </div>
+                    <div class="flex items-center gap-0.5">
+                        <label for="" class="text-[12px]">فوق دیپلم</label>
+                        <input id="evidence" name="evidence" type="checkbox" value="Bachelordegree">
+                    </div>
+                    <div class="flex items-center gap-0.5">
+                        <label for="" class="text-[12px]">لیسانس</label>
+                        <input id="evidence" name="evidence" type="checkbox" value="Masterdegree">
+                    </div>
+                    <div class="flex items-center gap-0.5">
+                        <label for="" class="text-[12px]">دکترا</label>
+                        <input id="evidence" name="evidence" type="checkbox" value="Ph.d">
+                    </div>
+                </span>
+            </div>
+            <div class="flex flex-col items-start">
+                <label for="" class="text-[14px]">اخرین مدرک تحصیلی :</label>
+                <input type="text" id="study" name="study" placeholder="diploma" class="rounded-[5px] border border-black w-full px-3 text-[12px]">
+            </div>
+            <div class="flex flex-col items-start">
+                <label for="" class="text-[14px]">لطفا نام مدرسه یا دانشگاه را وار کنید :</label>
+                <input type="text" id="placeofsetudy" name="placeofstudy" placeholder="Elm va Sanat " class="rounded-[5px] border border-black w-full px-3 text-[12px]">
+            </div>
+            <div class="flex flex-col items-start">
+                <label for="" class="text-[14px]">لطفا مدل خود را وارد کنید :</label>
+                <input type="text" id="average" name="average" placeholder="17" class=" rounded-[5px] border border-black w-full px-3 text-[12px]">
+            </div>
+            <div class="flex flex-col items-start">
+                <label for="" class="text-[14px]">لطفا در مورد شغل خود صحبت کنید </label>
+                <input type="text" id="job" name="job" placeholder="studnt" class=" rounded-[5px] border border-black w-full px-3 text-[12px]">
+            </div>
+            <div class="flex flex-col items-start">
+                <label for="" class="text-[14px]">کجا کار می کنید:</label>
+                <input type="text" id="workplace" name="workplace" placeholder="studnt" class="rounded-[5px] border border-black w-full px-3 text-[12px]">
+            </div>
+           </section>
+           <section class="flex flex-col gap-3 lg:border-l lg:pl-3">
+            <div class="flex flex-col items-start">
+                <label for="" class="text-[14px]">کار شما از کی اغاز و کی پایان می بابد:</label>
+                <span class="flex items-center justify-around w-full">
+                    <div class="flex items-center gap-0.5">
+                        <label for="" class="text-[12px]">شروع:</label>
+                        <input type="date" id="startwork" name="startwork" class="border border-black text-[12px] px-3 rounded-[10px]">
+                    </div>
+                    <div class="flex items-center gap-0.5">
+                        <label for="" class="text-[12px]">پایان:</label>
+                        <input type="date" id="donework" name="donework" class="border border-black text-[12px] px-3 rounded-[10px]">
+                    </div>
+                </span>
+            </div>
+            <div class="flex flex-col items-start">
+                <label for="" class="text-[14px]">چه افتخاراتی داشتین:</label>
+                <textarea type="about" id="achievement" name="achievement" placeholder="I can write well."  class="rounded-[5px] h-[52px] border border-black w-full px-3 text-[12px]"></textarea>
+            </div>
+            <div class="flex flex-col items-start">
+                <label for="" class="text-[14px]">یکی از مهارت های خودتان را بنویسید:</label>
+                <input type="text" id="softskills" name="softskills" placeholder="I can play football well." class="rounded-[5px] border border-black w-full px-3 text-[12px]">
+            </div>            
+            <div class="flex flex-col items-start">
+                <label for="" class="text-[14px]">یکی دیگر از مهارت های خودتان را بنویسید::</label>
+                <input type="text" id="hardskills" name="hardskills" placeholder="I can write a website " class="rounded-[5px] border border-black w-full px-3 text-[12px]">
+            </div>  
+            <div class="flex flex-col items-start">
+                <label for="" class="text-[14px]">Please enter your level of mastery:</label>
+                <span class="w-full flex items-center justify-around">
+                    <div class="flex items-center gap-0.5">
+                        <label for="" class="text-[12px]">کم</label>
+                        <input type="checkbox" value="Low" id="levelskills" name="levelskills" >
+                    </div>
+                    <div class="flex items-center gap-0.5">
+                        <label for=""  class="text-[12px]">متوسط</label>
+                        <input type="checkbox" value="Middle" id="level" name="level" >
+                    </div>
+                    <div class="flex items-center gap-0.5">
+                        <label for=""  class="text-[12px]">زیاد</label>
+                        <input type="checkbox" value="Professional" id="level" name="level" >
+                    </div>
+                </span>
+                
+            </div>  
+            <div class="flex flex-col items-start">
+                <label for="" class="text-[14px]">چه زبانی بلد هستید:</label>
+                <input type="text" id="languages" name="languages" placeholder="Farsi " class="rounded-[5px] border border-black w-full px-3 text-[12px]">
+            </div> 
+            <div class="flex flex-col items-start">
+                <label for="" class="text-[14px]">چقدر مهارت دارید:</label>
+                <span class="w-full flex flex-col gap-1">
+                    <div class="flex  items-center gap-0.5">
+                        <label for="" class="text-[12px]">شنیدن</label>
+                        <input class="w-full" type="range" value="Listening" id="levellanguages" name="levellanguages" >
+                    </div>
+                    <div class="flex items-center gap-0.5">
+                        <label for=""  class="text-[12px]">صحبت</label>
+                        <input class="w-full"  type="range" value="Speaking" id="levellanguages" name="levellanguages" >
+                    </div>
+                    <div class="flex items-center gap-0.5">
+                        <label for=""  class="text-[12px]">نوشتن</label>
+                        <input class="w-full" type="range" value="Writing" id="levellanguages" name="levellanguages" >
+                    </div>
+                    <div class="flex items-center gap-0.5">
+                        <label for=""  class="text-[12px]">خواندن</label>
+                        <input class="w-full" type="range" value="Reading" id="levellanguages" name="levellanguages" >
+                    </div>
+                </span> 
+            </div> 
+            <div class="flex flex-col items-start">
+                <label for="" class="text-[14px]">در مورد خودتان توضیح دهید:</label>
+                <textarea type="" placeholder="About me :" id="aboutperson" name="aboutperson"  class="h-[50px] rounded-[5px] border border-black w-full px-3 text-[12px] "></textarea>  
+            </div>
+            <input type="submit" class=" w-full text-[12px] px-3 border rounded-[5px] hover:bg-gradient-to-r hover:from-blue-600 hover:to-blue-950 hover:text-white hover:border-indigo-400 hover:transition hover:duration-700">
+           </section>   
+        
+            </form>
+    </fieldset>
+    <script src="app/app.js"></script>
+</body>
+</html>
